@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "timestamp": "2025-08-09 00:45:06",
+    "system_info": {
+      "cpu_count": 10,
+      "cpu_freq": 3504,
+      "memory_total_gb": 16.0,
+      "python_version": "3.12.0",
+      "numpy_version": "2.3.2",
+      "platform": "posix"
+    },
+    "total_benchmarks": 21
+  },
+  "results": [
+    {
+      "matrix_size": 100,
+      "operation": "multiplication",
+      "implementation": "naive",
+      "execution_time": 0.056771374998788815,
+      "speedup": 1.0,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 100,
+      "operation": "transpose",
+      "implementation": "naive",
+      "execution_time": 0.0003138329993817024,
+      "speedup": 1.0,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 100,
+      "operation": "sum",
+      "implementation": "naive",
+      "execution_time": 0.00019091699505224824,
+      "speedup": 1.0,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 100,
+      "operation": "multiplication",
+      "implementation": "blocked",
+      "execution_time": 0.25063191600202117,
+      "speedup": 0.22651295136063596,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 100,
+      "operation": "multiplication",
+      "implementation": "ikj_reordered",
+      "execution_time": 0.22336904200346908,
+      "speedup": 0.25415954910129,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 100,
+      "operation": "transpose",
+      "implementation": "blocked",
+      "execution_time": 0.0012135839933762327,
+      "speedup": 0.25860014724535724,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 100,
+      "operation": "sum",
+      "implementation": "optimized",
+      "execution_time": 3.558300522854552e-05,
+      "speedup": 5.365398280049999,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 200,
+      "operation": "multiplication",
+      "implementation": "naive",
+      "execution_time": 0.46305716699862387,
+      "speedup": 1.0,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 200,
+      "operation": "transpose",
+      "implementation": "naive",
+      "execution_time": 0.001296250004088506,
+      "speedup": 1.0,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 200,
+      "operation": "sum",
+      "implementation": "naive",
+      "execution_time": 0.0008056250007939525,
+      "speedup": 1.0,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 200,
+      "operation": "multiplication",
+      "implementation": "blocked",
+      "execution_time": 1.928225208997901,
+      "speedup": 0.24014682768268275,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 200,
+      "operation": "multiplication",
+      "implementation": "ikj_reordered",
+      "execution_time": 1.80192199999874,
+      "speedup": 0.25697958457632886,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 200,
+      "operation": "transpose",
+      "implementation": "blocked",
+      "execution_time": 0.004747250000946224,
+      "speedup": 0.27305282086052707,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 200,
+      "operation": "sum",
+      "implementation": "optimized",
+      "execution_time": 4.7041998186614364e-05,
+      "speedup": 17.125654348228565,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 400,
+      "operation": "multiplication",
+      "implementation": "naive",
+      "execution_time": 4.061346458001935,
+      "speedup": 1.0,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 400,
+      "operation": "transpose",
+      "implementation": "naive",
+      "execution_time": 0.00545524999324698,
+      "speedup": 1.0,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 400,
+      "operation": "sum",
+      "implementation": "naive",
+      "execution_time": 0.00457737499527866,
+      "speedup": 1.0,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 400,
+      "operation": "multiplication",
+      "implementation": "blocked",
+      "execution_time": 16.043489208997926,
+      "speedup": 0.25314608344200745,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 400,
+      "operation": "multiplication",
+      "implementation": "ikj_reordered",
+      "execution_time": 14.807905041001504,
+      "speedup": 0.2742688075562682,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 400,
+      "operation": "transpose",
+      "implementation": "blocked",
+      "execution_time": 0.020264999999199063,
+      "speedup": 0.2691956572150303,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    },
+    {
+      "matrix_size": 400,
+      "operation": "sum",
+      "implementation": "optimized",
+      "execution_time": 0.0002528749973862432,
+      "speedup": 18.10133481993533,
+      "memory_usage": 0.0,
+      "cache_efficiency": 0.0
+    }
+  ],
+  "summary_statistics": {
+    "matrix_sizes": [
+      100,
+      200,
+      400
+    ],
+    "operations": [
+      "multiplication",
+      "transpose",
+      "sum"
+    ],
+    "implementations": [
+      "naive",
+      "blocked",
+      "ikj_reordered",
+      "optimized"
+    ],
+    "max_speedup": 18.10133481993533,
+    "avg_execution_time": 1.8893294286182416
+  }
+}
